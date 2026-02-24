@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Anggrek Kece Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌙 Anggrek Kece Store</h1>
+    <div class="cart-icon" onclick="toggleCart()">
+        🛒 <span id="cart-count">0</span>
+    </div>
+</header>
+
+<section class="products">
+
+    <div class="card">
+        <img src="gambar anggrek/anggrek-bulan-putih.jpg" alt="Bulan Putih">
+        <h2>Bulan Putih</h2>
+        <p class="price">Rp 150.000</p>
+        <p>Anggrek putih elegan dan mewah.</p>
+        <div class="buttons">
+            <button class="buy" onclick="buyNow('Bulan Putih')">Beli</button>
+            <button onclick="addToCart('Bulan Putih',150000)">🛒</button>
+            <button onclick="like(this)">❤️</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="gambar anggrek/anggrek-bulan-merah.jpg" alt="Bulan Merah">
+        <h2>Bulan Merah</h2>
+        <p class="price">Rp 170.000</p>
+        <p>Warna merah eksotis dan elegan.</p>
+        <div class="buttons">
+            <button class="buy" onclick="buyNow('Bulan Merah')">Beli</button>
+            <button onclick="addToCart('Bulan Merah',170000)">🛒</button>
+            <button onclick="like(this)">❤️</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="gambar anggrek/anggrek-dendrobium-phalaenopsis.jpg" alt="Dendrobium Phalaenopsis">
+        <h2>Dendrobium Phalaenopsis</h2>
+        <p class="price">Rp 200.000</p>
+        <p>Ungu cerah mempesona.</p>
+        <div class="buttons">
+            <button class="buy" onclick="buyNow('Dendrobium Phalaenopsis')">Beli</button>
+            <button onclick="addToCart('Dendrobium Phalaenopsis',200000)">🛒</button>
+            <button onclick="like(this)">❤️</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="gambar anggrek/anggrek-dendrobium-discolor.jpg" alt="Dendrobium Discolor">
+        <h2>Dendrobium Discolor</h2>
+        <p class="price">Rp 220.000</p>
+        <p>Motif unik dan langka.</p>
+        <div class="buttons">
+            <button class="buy" onclick="buyNow('Dendrobium Discolor')">Beli</button>
+            <button onclick="addToCart('Dendrobium Discolor',220000)">🛒</button>
+            <button onclick="like(this)">❤️</button>
+        </div>
+    </div>
+
+</section>
+
+<div class="cart-panel" id="cart-panel">
+    <h2>Keranjang Belanja</h2>
+    <div id="cart-items"></div>
+    <h3>Total: Rp <span id="total-price">0</span></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
